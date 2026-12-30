@@ -1,0 +1,26 @@
+{
+  "surahs_count": 114,
+  "ayahs_count": 6236,
+  "words_total": 77881,
+  "words_with_siraaj_meaning": 6004,
+  "siraaj_total_entries": 6109,
+  "siraaj_unmatched_entries": 105,
+  "siraaj_empty_ayahs": 2588,
+  "missing_muyassar_count": 0,
+  "missing_muyassar_sample": [],
+  "missing_mukhtasar_count": 0,
+  "missing_mukhtasar_sample": [],
+  "db_size_bytes": 25841664,
+  "db_size_mb": 24.64,
+  "db_sha256": "625facda15453b8e9189927016a492e752647fcb4ce5b035c98c07178b90d4ad",
+  "commits": {
+    "hanafiakh/tafsir-api": "101f8c59c4a40aff083f498a26a438d43fb7231a",
+    "spa5k/tafsir_api": "3dc9adbd08e899343a55ae1883fb32dc6fa2e480",
+    "akg418/quraan": "b98711e1d2839d2144ac7edfa0fc441e3dd92ea5"
+  },
+  "source_bytes": {
+    "muyassar": 4088734,
+    "mukhtasar": 3492595,
+    "siraaj": 2902804
+  }
+}

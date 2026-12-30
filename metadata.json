@@ -1,0 +1,6 @@
+{
+  "name": "سُلَّم التفسير",
+  "description": "تطبيق تعلّم وتدبّر تفسير القرآن الكريم ومفرداته بأسلوب تفاعلي هادئ ودون اتصال مع 12 ثيماً إسلامياً ونظام مراجعة متباعدة FSRS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

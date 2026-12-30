@@ -1,0 +1,245 @@
+<resources>
+    <string name="app_name">سُلَّم التفسير</string>
+    <string name="app_tagline">خطوتك الهادئة لفهم القرآن وتدبّره</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_path">المسار</string>
+    <string name="nav_lessons">الدروس</string>
+    <string name="nav_quran">المصحف</string>
+    <string name="nav_search">البحث</string>
+    <string name="nav_saved">المحفوظات</string>
+    <string name="nav_tafsir">مكتبة التفسير</string>
+    <string name="nav_review">المراجعة</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <!-- Common -->
+    <string name="action_continue">متابعة</string>
+    <string name="action_next">التالي</string>
+    <string name="action_previous">السابق</string>
+    <string name="action_back">رجوع</string>
+    <string name="action_skip">تخطي</string>
+    <string name="action_start">ابدأ الآن</string>
+    <string name="action_check">تحقق</string>
+    <string name="action_retry">حاول مرة أخرى</string>
+    <string name="action_close">إغلاق</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_confirm">تأكيد</string>
+    <string name="action_save">حفظ</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_open_external">فتح خارج التطبيق</string>
+    <string name="action_show_hint">عرض تلميح</string>
+    <string name="action_hide_hint">إخفاء التلميح</string>
+    <string name="action_reveal">اكشف الإجابة</string>
+    <string name="action_show_tafsir">عرض التفسير</string>
+    <string name="action_hide_tafsir">إخفاء التفسير</string>
+    <string name="action_add_bookmark">حفظ في المفضلة</string>
+    <string name="action_remove_bookmark">إزالة من المفضلة</string>
+    <string name="action_done">تم</string>
+    <string name="action_reset">إعادة</string>
+    <string name="loading">جارٍ التحميل…</string>
+
+    <!-- Splash & Onboarding -->
+    <string name="splash_preparing">جارٍ تجهيز مكتبة التفسير…</string>
+    <string name="onboarding_title_1">تعلّم التفسير بهدوء وتدرّج</string>
+    <string name="onboarding_body_1">دروس قصيرة مرتّبة تجمع بين النص القرآني المضبوط، ومعاني الكلمات، والتدبّر، وأسئلة الاسترجاع دون تعقيد أو ضجيج.</string>
+    <string name="onboarding_title_2">اختر مستواك للانطلاق</string>
+    <string name="onboarding_body_2">يمكنك البدء من أي كورس، وسيساعدك التطبيق على مراجعة المفردات في وقتها المناسب.</string>
+    <string name="onboarding_title_3">هدفك اليومي الهادئ</string>
+    <string name="onboarding_body_3">قليلٌ دائم خير من كثير منقطع. اختر عدد النقاط اليومية التي تناسب وقتك.</string>
+    <string name="level_beginner">مبتدئ — أتعرف على معاني السور القصيرة</string>
+    <string name="level_intermediate">متوسط — أريد تعميق الفهم والتدبّر</string>
+    <string name="onboarding_cta_start">ابدأ رحلتك الآن</string>
+
+    <!-- Home -->
+    <string name="home_greeting_morning">صباح النور والبركة</string>
+    <string name="home_greeting_evening">مساء السكينة والطمأنينة</string>
+    <string name="home_continue_title">أكمل من حيث توقفت</string>
+    <string name="home_start_first">ابدأ أول درس</string>
+    <string name="home_daily_goal">الهدف اليومي</string>
+    <string name="home_streak_days">%1$d يوم استمرار</string>
+    <string name="home_xp_value">%1$d XP</string>
+    <string name="home_review_due_title">المراجعة اليومية</string>
+    <string name="home_review_due_count">%1$d مفردة جاهزة للمراجعة</string>
+    <string name="home_review_all_done">لا توجد مراجعات مستحقة الآن</string>
+    <string name="home_review_start">ابدأ المراجعة</string>
+    <string name="home_courses_section">الكورسات المتاحة</string>
+    <string name="home_quick_links">وصول سريع</string>
+    <string name="home_bookmarks">المحفوظات</string>
+    <string name="home_progress">التقدم والإنجازات</string>
+    <string name="home_packs">حزم المحتوى</string>
+    <string name="home_themes">المظهر</string>
+
+    <!-- Paths & Courses -->
+    <string name="path_screen_title">المسار والكورسات</string>
+    <string name="path_label">مسار فهم القرآن</string>
+    <string name="path_courses_count">%1$d كورسات</string>
+    <string name="course_units_count">%1$d وحدات</string>
+    <string name="course_lessons_count">%1$d دروس</string>
+    <string name="course_minutes">%1$d د</string>
+    <string name="course_status_new">جديد</string>
+    <string name="course_status_in_progress">قيد التعلّم</string>
+    <string name="course_status_completed">مكتمل</string>
+    <string name="course_status_locked">يفتح بعد الدرس السابق</string>
+    <string name="course_author_prefix">المؤلف:</string>
+    <string name="unit_lessons_header">دروس الوحدة</string>
+    <string name="unit_quiz_label">اختبار الوحدة</string>
+    <string name="percent_format">%1$d%%</string>
+
+    <!-- Lesson Player -->
+    <string name="lesson_complete_title">أتممت الدرس بحمد الله</string>
+    <string name="lesson_complete_subtitle">خطوة مباركة في فهم كتاب الله وتدبّره.</string>
+    <string name="lesson_complete_accuracy">دقة الإجابات</string>
+    <string name="lesson_complete_xp">نقاط XP المكتسبة</string>
+    <string name="lesson_complete_already">مكتمل مسبقاً (دون نقاط مكررة)</string>
+    <string name="lesson_complete_next">الدرس التالي</string>
+    <string name="lesson_complete_review">مراجعة الأخطاء</string>
+    <string name="lesson_complete_back_unit">العودة للوحدة</string>
+    <string name="lesson_required_hint">أجب عن السؤال للمتابعة</string>
+    <string name="lesson_page_progress">صفحة %1$d من %2$d</string>
+    <string name="lesson_exit_title">مغادرة الدرس؟</string>
+    <string name="lesson_exit_body">سيُحفظ موضعك الحالي تلقائياً لتكمل في أي وقت.</string>
+    <string name="lesson_exit_confirm">حفظ ومغادرة</string>
+    <string name="lesson_reflection_badge">وقفة تدبّر شخصية</string>
+    <string name="lesson_reflection_note">التأمل الشخصي لا يُقيّم كصح أو خطأ، ويختلف عن التفسير المنقول.</string>
+    <string name="lesson_reflection_placeholder">اكتب خاطرتك أو تأملك هنا (يُحفظ محلياً)…</string>
+
+    <!-- Blocks -->
+    <string name="block_unsupported_title">عنصر محتوى غير مدعوم</string>
+    <string name="block_unsupported_body">هذا النوع (%1$s) يحتاج إلى إصدار أحدث من التطبيق، ويمكنك متابعة بقية الدرس بأمان.</string>
+    <string name="block_offline_media">غير متاح دون اتصال بالإنترنت</string>
+    <string name="block_audio_transcript">النص المفرّغ</string>
+    <string name="block_audio_demo_note">ملف صوتي غير متوفر محلياً — استعرض النص المفرّغ أو شغّل التلاوة عند توفر الاتصال.</string>
+    <string name="block_youtube_label">مادة مرئية عبر يوتيوب</string>
+    <string name="block_tafsir_label">التفسير الميسّر</string>
+    <string name="block_word_focus_hint">اضغط على الكلمة المميزة لعرض معناها</string>
+    <string name="block_callout_info">فائدة</string>
+    <string name="block_callout_tip">إرشاد</string>
+    <string name="block_callout_warning">تنبيه</string>
+    <string name="block_summary_title">خلاصة الدرس</string>
+
+    <!-- Questions & Feedback -->
+    <string name="feedback_correct_title">أحسنت، إجابة موفّقة</string>
+    <string name="feedback_incorrect_title">ليس بعد — تعلّم من الفكرة</string>
+    <string name="feedback_partial_title">إجابة جزئية</string>
+    <string name="feedback_explanation_label">التوضيح</string>
+    <string name="feedback_hint_label">تلميح</string>
+    <string name="q_true">صحيح</string>
+    <string name="q_false">خطأ</string>
+    <string name="q_select_all">اختر جميع الإجابات الصحيحة</string>
+    <string name="q_matching_instruction">اضغط عنصراً من اليمين ثم ما يوافقه من اليسار</string>
+    <string name="q_matching_reset">إعادة المطابقة</string>
+    <string name="q_ordering_instruction">اضغط على العناصر بالترتيب الصحيح أو استخدم أسهم التعديل</string>
+    <string name="q_word_bank_instruction">اختر الكلمات المناسبة لإكمال الفراغات</string>
+    <string name="q_categorize_instruction">اختر عنصراً ثم اضغط على التصنيف المناسب له</string>
+    <string name="q_short_answer_placeholder">اكتب إجابتك هنا (يُراعى توحيد التشكيل والهمزات)…</string>
+    <string name="q_flashcard_front">فكّر في المعنى ثم اكشف الإجابة</string>
+    <string name="q_flashcard_knew">تذكّرتها</string>
+    <string name="q_flashcard_didnt">أحتاج مراجعتها</string>
+    <string name="q_recall_prompt">اكتب ما تتذكّره في ذهنك ثم قيّم تذكّرك</string>
+    <string name="q_audio_play_prompt">استمع للمقطع ثم اختر الإجابة المناسبة</string>
+    <string name="q_audio_stop">إيقاف</string>
+    <string name="q_audio_play">تشغيل</string>
+
+    <!-- Tafsir Room / Library -->
+    <string name="tafsir_library_title">مكتبة التفسير</string>
+    <string name="tafsir_library_subtitle">قراءة هادئة · ملاحظات مصنّفة · بطاقات تعليمية</string>
+    <string name="tafsir_room_title">مكتبة التفسير</string>
+    <string name="tafsir_room_subtitle">قراءة هادئة للآيات مع معاني المفردات والتفسير</string>
+    <string name="tafsir_select_surah">اختر السورة</string>
+    <string name="tafsir_add_note">ملاحظة تدبرية</string>
+    <string name="tafsir_note_saved">تم حفظ الملاحظة</string>
+    <string name="tafsir_vocab_title">معاني المفردات</string>
+    <string name="tafsir_note_hint">دوّن خاطرة أو معنى استوقفتك عند هذه الآية…</string>
+
+    <!-- Review (FSRS) -->
+    <string name="review_title">المراجعة والأخطاء</string>
+    <string name="review_tab_due">المستحقة اليوم</string>
+    <string name="review_tab_mistakes">سجل الأخطاء</string>
+    <string name="review_empty_title">أحسنت! أنجزت مراجعتك</string>
+    <string name="review_empty_body">لا توجد مفردات مستحقة الآن. يمكنك إكمال درس جديد لتنمية رصيدك.</string>
+    <string name="review_mistakes_empty">لا توجد أخطاء مسجّلة حالياً</string>
+    <string name="review_session_complete">تمت جلسة المراجعة بنجاح</string>
+    <string name="review_due_label">جاهز للمراجعة</string>
+    <string name="review_total_tracked">مفردات مُتابَعة: %1$d</string>
+    <string name="review_rate_again">نسيت</string>
+    <string name="review_rate_hard">صعب</string>
+    <string name="review_rate_good">جيد</string>
+    <string name="review_rate_easy">سهل</string>
+    <string name="review_next_due">الموعد القادم: %1$s</string>
+    <string name="review_interval_today">اليوم</string>
+    <string name="review_interval_tomorrow">غداً</string>
+    <string name="review_interval_days">بعد %1$d أيام</string>
+
+    <!-- Bookmarks -->
+    <string name="bookmarks_title">المحفوظات والملاحظات</string>
+    <string name="bookmarks_empty_title">لا توجد محفوظات بعد</string>
+    <string name="bookmarks_empty_body">احفظ الآيات أو الصفحات التي تود الرجوع إليها من الدروس أو غرفة التفسير.</string>
+    <string name="bookmarks_tab_saved">المحفوظة</string>
+    <string name="bookmarks_tab_notes">ملاحظاتي</string>
+
+    <!-- Progress & Achievements -->
+    <string name="progress_title">التقدم والإنجازات</string>
+    <string name="progress_total_xp">إجمالي النقاط</string>
+    <string name="progress_completed_lessons">الدروس المكتملة</string>
+    <string name="progress_accuracy">دقة الإجابات</string>
+    <string name="progress_streak">أيام الاستمرار</string>
+    <string name="progress_courses_header">تقدم الكورسات</string>
+    <string name="progress_achievements_header">الإنجازات الهادئة</string>
+    <string name="progress_weekly_activity">النشاط في آخر 7 أيام</string>
+    <string name="achievement_unlocked">تم تحقيقه</string>
+    <string name="achievement_locked">قيد الوصول</string>
+
+    <!-- Content Packs -->
+    <string name="packs_title">حزم المحتوى والتنزيلات</string>
+    <string name="packs_subtitle">استورد حزم سُلَّم (.sullam أو .json) للعمل دون اتصال بالكامل.</string>
+    <string name="packs_import_button">استيراد حزمة</string>
+    <string name="packs_installed_header">الحزم المثبّتة</string>
+    <string name="packs_builtin_badge">مدمجة</string>
+    <string name="packs_imported_badge">مستوردة</string>
+    <string name="packs_version">الإصدار %1$s</string>
+    <string name="packs_schema">العقد %1$s</string>
+    <string name="packs_validate_title">فحص الحزمة</string>
+    <string name="packs_preview_title">معاينة قبل التثبيت</string>
+    <string name="packs_install_confirm">تثبيت ذري الآن</string>
+    <string name="packs_install_success">تم تثبيت الحزمة بنجاح وتحديث الكورسات</string>
+    <string name="packs_install_error">تعذّر تثبيت الحزمة ولم يُمسّ المحتوى المثبّت مسبقاً</string>
+    <string name="packs_delete_confirm_title">حذف الحزمة المستوردة؟</string>
+    <string name="packs_delete_confirm_body">سيُحذف محتوى الحزمة فقط بينما يبقى تقدّمك وملاحظاتك محفوظة.</string>
+
+    <!-- Settings & Appearance -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_section_appearance">المظهر والقراءة</string>
+    <string name="settings_appearance">الثيمات والمظهر (14 ثيماً)</string>
+    <string name="settings_quran_font_size">حجم خط الآيات والتفسير</string>
+    <string name="settings_show_tafsir_default">إظهار التفسير تلقائياً داخل الآيات</string>
+    <string name="settings_section_learning">التعلّم والأهداف</string>
+    <string name="settings_daily_goal">الهدف اليومي (%1$d XP)</string>
+    <string name="settings_reminder">التذكير اليومي الهادئ</string>
+    <string name="settings_reminder_time">وقت التذكير: %1$s</string>
+    <string name="settings_section_data">البيانات والمحتوى</string>
+    <string name="settings_manage_packs">إدارة حزم المحتوى</string>
+    <string name="settings_bookmarks">المحفوظات والملاحظات</string>
+    <string name="settings_export_progress">تصدير نسخة من التقدم (JSON)</string>
+    <string name="settings_export_success">تم حفظ نسخة التقدم بنجاح</string>
+    <string name="settings_reset_progress">إعادة ضبط التقدم</string>
+    <string name="settings_reset_dialog_title">تأكيد إعادة ضبط التقدم</string>
+    <string name="settings_reset_dialog_body">سيتم مسح الدروس المكتملة والمراجعات والنقاط والإنجازات، مع إبقاء الدروس المدمجة كما هي.</string>
+    <string name="settings_section_about">حول التطبيق</string>
+    <string name="settings_about_title">عن سُلَّم التفسير والمصادر</string>
+    <string name="settings_about_body">سُلَّم التفسير تطبيق تعليمي مفتوح العقد ضمن منظومة سُلَّم، مصمّم لتعلّم وتدبّر معاني القرآن الكريم دون اتصال بالإنترنت. النصوص القرآنية مأخوذة بصيغتها المضبوطة من المصدر المعتمد دون توليد آلي، والمعاني التفسيرية مستقاة من التفسير الميسّر ومصادر موثقة للمبتدئين.</string>
+    <string name="settings_version_label">الإصدار 1.2 (مفردات جزء عمّ)</string>
+
+    <string name="appearance_title">المظهر والثيمات</string>
+    <string name="appearance_subtitle">اختر اللوحة الإسلامية المريحة لقراءتك الطويلة. يُحفظ اختيارك ويُطبّق فوراً في كامل التطبيق.</string>
+    <string name="appearance_filter_all">الكل (14)</string>
+    <string name="appearance_filter_dark">داكن (7)</string>
+    <string name="appearance_filter_light">فاتح (7)</string>
+    <string name="appearance_preview_ayah">﴿اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ﴾</string>
+    <string name="appearance_active">نشط</string>
+
+    <string name="font_scale_small">صغير</string>
+    <string name="font_scale_normal">عادي</string>
+    <string name="font_scale_large">كبير</string>
+    <string name="font_scale_xl">كبير جداً</string>
+</resources>
